@@ -1,0 +1,40 @@
+{
+  "name": "5g-emergency-ai-api",
+  "version": "1.0.0",
+  "description": "AI-driven 5G Emergency Response Network",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "dev": "nodemon api/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "emergency",
+    "healthcare",
+    "ai",
+    "5g",
+    "prediction"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "axios": "^1.5.0",
+    "socket.io": "^4.5.4",
+    "redis": "^4.6.8",
+    "prom-client": "^14.2.0",
+    "winston": "^3.11.0",
+    "joi": "^17.10.2",
+    "helmet": "^7.1.0",
+    "express-ratelimit": "^7.1.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3",
+    "nodemon": "^3.0.1"
+  }
+}
